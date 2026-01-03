@@ -1,0 +1,71 @@
+@charset "UTF-8";
+/****** GLOBAL STYLES ******/
+
+/*removed "html," from the block named body */
+
+body {
+  margin: 0px;
+  background: url(../img/symphony.png) repeat; /* Background image from http://subtlepatterns.com/ */
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  color: DimGray;
+}
+
+/* Removed unused h1,h2,h3,h4 block */
+
+
+#wrapper {
+  margin-top: 150px;
+}
+
+
+h1 {
+  color: tomato;
+}
+
+h1.name {
+  margin-bottom: 0px;
+  border: 10px solid tomato;
+  padding: 30px;
+  display: inline;
+}
+
+
+h2 {
+  color: Salmon;
+}
+
+h2.title {
+  margin-top: 40px;
+  padding: 30px;
+}
+
+/***** CONTACT STYLES *****/
+
+.number {
+  color: DarkSeaGreen;
+}
+
+a.email {
+  color: DarkSeaGreen;
+  text-decoration: none;
+}
+
+.line-break {
+  border: 1px solid grey;
+  margin: 30px auto;
+  width: 50%;
+}
+
+
+
+/***** QUOTE STYLES *****/
+
+.quote {
+  font-style: italic;
+  font-size: 20px;
+  margin-top: 50px;
+  line-height: 30px;
+}
+
+/* Reorganised sequence according to page layout, repositioned comments on image */
